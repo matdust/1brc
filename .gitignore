@@ -1,0 +1,7 @@
+*.txt
+*.nettrace
+*.json.gz
+
+**/obj
+**/bin
+**/.vscode
